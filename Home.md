@@ -1,0 +1,22 @@
+Welcome to the portable-disk-drive wiki!
+***
+This version of the portable-disk-drive uses a Wifi manager to setup the Wifi setting.
+This has the advantage that you do not need to change code to make this work for you.
+Just connect using you phone to the ESP hotspot and setup the Wifi settings.
+You can reset the Wifi Settings by holding in the Boot Button for 5 Seconds.
+And press the reset after this as it sometimes will go in to boot mode.
+
+
+## FAQ:
+Q1) ESP power supply problem when you power the ESP from an USB adapter.
+
+A1) The ESP when using Wifi can use up to 500mA and then the SD card will also add something to this, so some times the USB will not supply sufficient current.
+***
+Q2) Why is the is the down / Upload so slow.
+
+A2)  This is mainly because the Wifi handling is not so fast on the ESP compared to your PC.
+***
+Q3) What is the Maximum sd-card size.
+
+A3) At the moment this is 32GB.
+
